@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 08:07+0000\n"
+"POT-Creation-Date: 2026-12-14 00:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,31 +17,31 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: Module.php:551 src/StaticSiteExport/NavigationLink/Mapping.php:19
+#: Module.php:573 src/StaticSiteExport/NavigationLink/Mapping.php:19
 msgid "Map browse"
 msgstr ""
 
-#: Module.php:1023 view/common/csv-import/mapping.phtml:3
+#: Module.php:1050 view/common/csv-import/mapping.phtml:3
 #: view/common/csv-import/mapping.phtml:6
-#: view/common/mapping-item-form.phtml:29
+#: view/common/mapping-item-form.phtml:33
 msgid "Mapping"
 msgstr ""
 
-#: Module.php:1074
+#: Module.php:1101
 msgid "Map feature presence"
 msgstr ""
 
-#: Module.php:1075
+#: Module.php:1102
 #: view/common/advanced-search/mapping-item-feature-presence.phtml:5
 msgid "Has map features"
 msgstr ""
 
-#: Module.php:1075
+#: Module.php:1102
 #: view/common/advanced-search/mapping-item-feature-presence.phtml:6
 msgid "Has no map features"
 msgstr ""
 
-#: Module.php:1082
+#: Module.php:1109
 msgid "Geographic location"
 msgstr ""
 
@@ -168,28 +168,28 @@ msgstr ""
 msgid "Default Bounds (sw_lng,sw_lat,ne_lng,ne_lat)"
 msgstr ""
 
-#: view/common/mapping-item-form.phtml:30
+#: view/common/mapping-item-form.phtml:34
 msgid "Edit item map features"
 msgstr ""
 
-#: view/common/mapping-item-form.phtml:39
+#: view/common/mapping-item-form.phtml:43
 msgid "Close Me"
 msgstr ""
 
-#: view/common/mapping-item-form.phtml:40
+#: view/common/mapping-item-form.phtml:44
 msgid "Feature image"
 msgstr ""
 
-#: view/common/mapping-item-form.phtml:41
+#: view/common/mapping-item-form.phtml:45
 msgid "No Image"
 msgstr ""
 
-#: view/common/mapping-item-form.phtml:62
-#: view/common/mapping-item-form.phtml:63
+#: view/common/mapping-item-form.phtml:78
+#: view/common/mapping-item-form.phtml:79
 msgid "Feature label"
 msgstr ""
 
-#: view/common/mapping-item-form.phtml:65
+#: view/common/mapping-item-form.phtml:81
 msgid "Select feature image"
 msgstr ""
 
@@ -248,19 +248,19 @@ msgstr ""
 msgid "USGS (detailed for the United States only)"
 msgstr ""
 
-#: Module.php:417
+#: Module.php:439
 msgid "Delete features"
 msgstr ""
 
-#: Module.php:428
+#: Module.php:450
 msgid "Copy coordinates to markers"
 msgstr ""
 
-#: Module.php:436
+#: Module.php:458
 msgid "Update features"
 msgstr ""
 
-#: Module.php:681
+#: Module.php:708
 #, php-format
 msgid ""
 "Select the basemap provider. The default is OpenStreetMap.Mapnik. These "
@@ -271,16 +271,16 @@ msgid ""
 "between map features."
 msgstr ""
 
-#: Module.php:686 Module.php:966
+#: Module.php:713 Module.php:993
 #: view/common/navigation-link-form/mapping-map-browse.phtml:11
 msgid "[Default provider]"
 msgstr ""
 
-#: Module.php:699
+#: Module.php:726
 msgid "Carto API key"
 msgstr ""
 
-#: Module.php:701
+#: Module.php:728
 #, php-format
 msgid ""
 "Without a key, Carto watermarks every tile, so Carto basemaps show "
@@ -288,11 +288,11 @@ msgid ""
 "visible to anyone who views a map. Get a key at %s."
 msgstr ""
 
-#: Module.php:717
+#: Module.php:744
 msgid "Mapbox access token"
 msgstr ""
 
-#: Module.php:719
+#: Module.php:746
 #, php-format
 msgid ""
 "Without a token, Mapbox serves no tiles, so the Mapbox basemap shows "
@@ -301,43 +301,43 @@ msgid ""
 "Get a token at %s."
 msgstr ""
 
-#: Module.php:735 Module.php:856 src/Form/Fieldset/DefaultViewFieldset.php:28
+#: Module.php:762 Module.php:883 src/Form/Fieldset/DefaultViewFieldset.php:28
 msgid "Minimum zoom level"
 msgstr ""
 
-#: Module.php:736 src/Form/Fieldset/DefaultViewFieldset.php:29
+#: Module.php:763 src/Form/Fieldset/DefaultViewFieldset.php:29
 msgid ""
 "Set the minimum zoom level down to which the map will be displayed. The "
 "default is 0."
 msgstr ""
 
-#: Module.php:751 Module.php:875 src/Form/Fieldset/DefaultViewFieldset.php:42
+#: Module.php:778 Module.php:902 src/Form/Fieldset/DefaultViewFieldset.php:42
 msgid "Maximum zoom level"
 msgstr ""
 
-#: Module.php:752 src/Form/Fieldset/DefaultViewFieldset.php:43
+#: Module.php:779 src/Form/Fieldset/DefaultViewFieldset.php:43
 msgid ""
 "Set the maximum zoom level up to which the map will be displayed. The "
 "default is 19."
 msgstr ""
 
-#: Module.php:768
+#: Module.php:795
 msgid ""
 "Set the default bounds of the map by navigating to the desired view and "
 "clicking \"Set the current view as the default view\"."
 msgstr ""
 
-#: Module.php:781 Module.php:979
+#: Module.php:808 Module.php:1006
 msgid "Default zoom of the map of an item"
 msgstr ""
 
-#: Module.php:782
+#: Module.php:809
 msgid ""
 "Maximum zoom level used by default, for example 12 for a city. It can be "
 "overridden by site. Keep empty for autofit."
 msgstr ""
 
-#: Module.php:840
+#: Module.php:867
 #, php-format
 msgid ""
 "Select the basemap provider. Leave empty to use the global setting (%s). "
@@ -348,50 +348,50 @@ msgid ""
 "contrast between map features."
 msgstr ""
 
-#: Module.php:843
+#: Module.php:870
 msgid "[Global setting]"
 msgstr ""
 
-#: Module.php:858
+#: Module.php:885
 #, php-format
 msgid ""
 "Set the minimum zoom level of the map. Leave empty to use the global setting "
 "(%s)."
 msgstr ""
 
-#: Module.php:877
+#: Module.php:904
 #, php-format
 msgid ""
 "Set the maximum zoom level of the map. Leave empty to use the global setting "
 "(%s)."
 msgstr ""
 
-#: Module.php:895
+#: Module.php:922
 msgid ""
 "Set the default bounds of the map by navigating to the desired view and "
 "clicking \"Set the current view as the default view\". Leave unconfigured to "
 "use the global setting."
 msgstr ""
 
-#: Module.php:930
+#: Module.php:957
 msgid "Add feature presence to advanced search"
 msgstr ""
 
-#: Module.php:941
+#: Module.php:968
 msgid "Add geographic location to advanced search"
 msgstr ""
 
-#: Module.php:952
+#: Module.php:979
 msgid "Disable clustering of map features"
 msgstr ""
 
-#: Module.php:953
+#: Module.php:980
 msgid ""
 "Map features are markers, polygons, polylines, and rectangles. Note that "
 "large features may not cluster."
 msgstr ""
 
-#: Module.php:965 src/Form/Fieldset/DefaultViewFieldset.php:16
+#: Module.php:992 src/Form/Fieldset/DefaultViewFieldset.php:16
 msgid ""
 "Select the basemap provider. The default is OpenStreetMap.Mapnik. These "
 "providers are offered AS-IS. There is no guarantee of service or speed. "
@@ -401,7 +401,7 @@ msgid ""
 "between map features."
 msgstr ""
 
-#: Module.php:980
+#: Module.php:1007
 msgid ""
 "Maximum zoom level used by default, for example 12 for a city. Keep empty to "
 "use general setting."

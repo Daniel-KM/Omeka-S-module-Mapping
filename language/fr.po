@@ -14,8 +14,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 00:00+0000\n"
-"PO-Revision-Date: 2017-09-14 20:15+0000\n"
-"Last-Translator: Daniel Berthereau <daniel.transifex@berthereau.net>, 2024\n"
+"PO-Revision-Date: 2026-12-14 00:00+0000\n"
+"Last-Translator: Daniel Berthereau <daniel.transifex@berthereau.net>, 2026\n"
 "Language-Team: French (https://app.transifex.com/omeka/teams/14184/fr/)\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -24,37 +24,37 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 "X-Generator: Poedit 3.6\n"
 
-#: Module.php:551 src/StaticSiteExport/NavigationLink/Mapping.php:19
+#: Module.php:573 src/StaticSiteExport/NavigationLink/Mapping.php:19
 msgid "Map browse"
-msgstr ""
+msgstr "Parcourir la carte"
 
-#: Module.php:1023 view/common/csv-import/mapping.phtml:3
+#: Module.php:1050 view/common/csv-import/mapping.phtml:3
 #: view/common/csv-import/mapping.phtml:6
-#: view/common/mapping-item-form.phtml:29
+#: view/common/mapping-item-form.phtml:33
 msgid "Mapping"
 msgstr "Carte"
 
-#: Module.php:1074
+#: Module.php:1101
 msgid "Map feature presence"
-msgstr ""
+msgstr "Présence d’éléments sur la carte"
 
-#: Module.php:1075
+#: Module.php:1102
 #: view/common/advanced-search/mapping-item-feature-presence.phtml:5
 msgid "Has map features"
-msgstr ""
+msgstr "A des éléments sur la carte"
 
-#: Module.php:1075
+#: Module.php:1102
 #: view/common/advanced-search/mapping-item-feature-presence.phtml:6
 msgid "Has no map features"
-msgstr ""
+msgstr "N’a pas d’élément sur la carte"
 
-#: Module.php:1082
+#: Module.php:1109
 msgid "Geographic location"
-msgstr ""
+msgstr "Lieu géographique"
 
 #: src/Collecting/FormPromptMap.php:30
 msgid "Enter a marker label"
-msgstr ""
+msgstr "Saisir le libellé du marqueur"
 
 #: src/Site/BlockLayout/MapGroups.php:78
 #, php-format
@@ -62,18 +62,20 @@ msgid ""
 "This block requires MySQL 8.0.24+ or MariaDB 12.0.1+. Your database version "
 "is %s."
 msgstr ""
+"Ce bloc nécessite MySQL 8.0.24+ ou MariaDB 12.0.1+. La version de votre base "
+"de données est %s."
 
 #: src/View/Helper/FormDefaultBounds.php:32
 msgid "Default bounds"
-msgstr ""
+msgstr "Limites par défaut"
 
 #: view/common/advanced-search/mapping-item-feature-presence.phtml:3
 msgid "Search by map feature presence"
-msgstr ""
+msgstr "Rechercher par présence d’éléments sur la carte"
 
 #: view/common/advanced-search/mapping-item-feature-presence.phtml:8
 msgid "Select map feature presence…"
-msgstr ""
+msgstr "Choisir la présence d’éléments sur la carte…"
 
 #: view/common/advanced-search/mapping-item-geographic-location.phtml:5
 msgid "Address"
@@ -117,7 +119,7 @@ msgstr "Image du média"
 
 #: view/common/batch-update/mapping-update-features.phtml:7
 msgid "Label source"
-msgstr ""
+msgstr "Source du libellé"
 
 #: view/common/block-layout/mapping-block-form/default-view.phtml:1
 msgid "Default View"
@@ -128,10 +130,12 @@ msgstr "Vue par défaut"
 msgid ""
 "Set the default view using the in-map controls. The current zoom level is %s."
 msgstr ""
+"Définissez la vue par défaut avec les commandes de la carte. Le niveau de "
+"zoom actuel est %s."
 
 #: view/common/block-layout/mapping-block-form/default-view.phtml:8
 msgid "Set default map view"
-msgstr ""
+msgstr "Définir la vue par défaut de la carte"
 
 #: view/common/block-layout/mapping-block-form/groups.phtml:1
 msgid "Groups"
@@ -139,17 +143,19 @@ msgstr "Groupes"
 
 #: view/common/block-layout/mapping-block-form/overlays.phtml:16
 msgid "Overlays"
-msgstr ""
+msgstr "Superpositions"
 
 #: view/common/block-layout/mapping-block-form/overlays.phtml:20
 msgid ""
 "Add, edit, and delete overlays below. You may check which overlay you want "
 "open by default."
 msgstr ""
+"Ajoutez, modifiez et supprimez les superpositions ci-dessous. Vous pouvez "
+"cocher celle à afficher par défaut."
 
 #: view/common/block-layout/mapping-block-form/overlays.phtml:33
 msgid "Save overlay"
-msgstr ""
+msgstr "Enregistrer la superposition"
 
 #: view/common/block-layout/mapping-block-form/timeline.phtml:1
 msgid "Timeline"
@@ -173,50 +179,50 @@ msgstr "Latitude/Longitude"
 
 #: view/common/csv-import/mapping.phtml:11
 msgid "Default Bounds (sw_lng,sw_lat,ne_lng,ne_lat)"
-msgstr ""
+msgstr "Limites par défaut (sw_lng,sw_lat,ne_lng,ne_lat)"
 
-#: view/common/mapping-item-form.phtml:30
+#: view/common/mapping-item-form.phtml:34
 msgid "Edit item map features"
-msgstr ""
+msgstr "Modifier les éléments de carte du contenu"
 
-#: view/common/mapping-item-form.phtml:39
+#: view/common/mapping-item-form.phtml:43
 msgid "Close Me"
 msgstr "Fermer"
 
-#: view/common/mapping-item-form.phtml:40
+#: view/common/mapping-item-form.phtml:44
 msgid "Feature image"
-msgstr ""
+msgstr "Image de l’élément"
 
-#: view/common/mapping-item-form.phtml:41
+#: view/common/mapping-item-form.phtml:45
 msgid "No Image"
-msgstr "Pas d’image"
+msgstr "Aucune image"
 
-#: view/common/mapping-item-form.phtml:62
-#: view/common/mapping-item-form.phtml:63
+#: view/common/mapping-item-form.phtml:78
+#: view/common/mapping-item-form.phtml:79
 msgid "Feature label"
-msgstr ""
+msgstr "Libellé de l’élément"
 
-#: view/common/mapping-item-form.phtml:65
+#: view/common/mapping-item-form.phtml:81
 msgid "Select feature image"
-msgstr ""
+msgstr "Choisir l’image de l’élément"
 
 #: view/common/mapping-popup/property-ex-group.phtml:6
 #: view/common/mapping-popup/property-ex-group.phtml:19
 #, php-format
 msgid "%s has any value"
-msgstr ""
+msgstr "%s a une valeur"
 
 #: view/common/mapping-popup/property-value-eq-group.phtml:6
 #: view/common/mapping-popup/property-value-eq-group.phtml:20
 #, php-format
 msgid "%s is exactly"
-msgstr ""
+msgstr "%s est exactement"
 
 #: view/common/mapping-popup/property-value-in-group.phtml:6
 #: view/common/mapping-popup/property-value-in-group.phtml:20
 #, php-format
 msgid "%s contains"
-msgstr ""
+msgstr "%s contient"
 
 #: view/common/mapping-popup/property-value-res-group.phtml:7
 #, php-format
@@ -225,7 +231,7 @@ msgstr "%s est"
 
 #: view/common/navigation-link-form/mapping-map-browse.phtml:16
 msgid "Basemap provider"
-msgstr ""
+msgstr "Fournisseur de fond de carte"
 
 #: view/mapping/site/index/browse.phtml:34
 msgid "Search Map"
@@ -233,41 +239,41 @@ msgstr "Rechercher sur la carte"
 
 #: Module.php:96
 msgid "CARTO (requires an API key)"
-msgstr ""
+msgstr "CARTO (nécessite une clé d’API)"
 
 #: Module.php:97
 msgid "Géoportail (detailed for France only)"
-msgstr ""
+msgstr "Géoportail (détaillé pour la France uniquement)"
 
 #: Module.php:98
 msgid "Mapbox (requires an access token)"
-msgstr ""
+msgstr "Mapbox (nécessite un jeton d’accès)"
 
 #: Module.php:99
 msgid "Stamen (requires a Stadia account)"
-msgstr ""
+msgstr "Stamen (nécessite un compte Stadia)"
 
 #: Module.php:100
 msgid "TopPlusOpen (detailed for Europe only)"
-msgstr ""
+msgstr "TopPlusOpen (détaillé pour l’Europe uniquement)"
 
 #: Module.php:101
 msgid "USGS (detailed for the United States only)"
-msgstr ""
+msgstr "USGS (détaillé pour les États-Unis uniquement)"
 
-#: Module.php:417
+#: Module.php:439
 msgid "Delete features"
-msgstr ""
+msgstr "Supprimer les éléments"
 
-#: Module.php:428
+#: Module.php:450
 msgid "Copy coordinates to markers"
-msgstr ""
+msgstr "Copier les coordonnées vers les marqueurs"
 
-#: Module.php:436
+#: Module.php:458
 msgid "Update features"
-msgstr ""
+msgstr "Mettre à jour les éléments"
 
-#: Module.php:681
+#: Module.php:708
 #, php-format
 msgid ""
 "Select the basemap provider. The default is OpenStreetMap.Mapnik. These "
@@ -277,29 +283,40 @@ msgid ""
 "consider Esri.NatGeoWorldMap or OpenTopoMap, which have higher contrast "
 "between map features."
 msgstr ""
+"Choisissez le fournisseur de fond de carte. Par défaut : "
+"OpenStreetMap.Mapnik. Ces fournisseurs sont proposés en l’état, sans "
+"garantie de service ni de rapidité. Stamen exige que le domaine de cette "
+"installation soit enregistré auprès d’un compte Stadia sur %s ; un seul "
+"enregistrement couvre tous les sites. Pour les visiteurs malvoyants, "
+"préférez Esri.NatGeoWorldMap ou OpenTopoMap, plus contrastés entre les "
+"éléments de la carte."
 
-#: Module.php:686 Module.php:966
+#: Module.php:713 Module.php:993
 #: view/common/navigation-link-form/mapping-map-browse.phtml:11
 msgid "[Default provider]"
-msgstr ""
+msgstr "[Fournisseur par défaut]"
 
-#: Module.php:699
+#: Module.php:726
 msgid "Carto API key"
-msgstr ""
+msgstr "Clé d’API Carto"
 
-#: Module.php:701
+#: Module.php:728
 #, php-format
 msgid ""
 "Without a key, Carto watermarks every tile, so Carto basemaps show "
 "OpenStreetMap instead. Applies to every site in this installation, and is "
 "visible to anyone who views a map. Get a key at %s."
 msgstr ""
+"Sans clé, Carto ajoute un filigrane à chaque tuile : les fonds de carte "
+"Carto affichent donc OpenStreetMap à la place. S’applique à tous les sites "
+"de cette installation et reste visible par toute personne qui consulte une "
+"carte. Obtenir une clé sur %s."
 
-#: Module.php:717
+#: Module.php:744
 msgid "Mapbox access token"
-msgstr ""
+msgstr "Jeton d’accès Mapbox"
 
-#: Module.php:719
+#: Module.php:746
 #, php-format
 msgid ""
 "Without a token, Mapbox serves no tiles, so the Mapbox basemap shows "
@@ -307,44 +324,56 @@ msgid ""
 "every site in this installation, and is visible to anyone who views a map. "
 "Get a token at %s."
 msgstr ""
+"Sans jeton, Mapbox ne fournit aucune tuile : le fond de carte Mapbox affiche "
+"donc OpenStreetMap à la place. L’usage est facturé au compte du jeton. "
+"S’applique à tous les sites de cette installation et reste visible par toute "
+"personne qui consulte une carte. Obtenir un jeton sur %s."
 
-#: Module.php:735 Module.php:856 src/Form/Fieldset/DefaultViewFieldset.php:28
+#: Module.php:762 Module.php:883 src/Form/Fieldset/DefaultViewFieldset.php:28
 msgid "Minimum zoom level"
-msgstr ""
+msgstr "Niveau de zoom minimal"
 
-#: Module.php:736 src/Form/Fieldset/DefaultViewFieldset.php:29
+#: Module.php:763 src/Form/Fieldset/DefaultViewFieldset.php:29
 msgid ""
 "Set the minimum zoom level down to which the map will be displayed. The "
 "default is 0."
 msgstr ""
+"Définissez le niveau de zoom minimal jusqu’auquel la carte est affichée. Par "
+"défaut : 0."
 
-#: Module.php:751 Module.php:875 src/Form/Fieldset/DefaultViewFieldset.php:42
+#: Module.php:778 Module.php:902 src/Form/Fieldset/DefaultViewFieldset.php:42
 msgid "Maximum zoom level"
-msgstr ""
+msgstr "Niveau de zoom maximal"
 
-#: Module.php:752 src/Form/Fieldset/DefaultViewFieldset.php:43
+#: Module.php:779 src/Form/Fieldset/DefaultViewFieldset.php:43
 msgid ""
 "Set the maximum zoom level up to which the map will be displayed. The "
 "default is 19."
 msgstr ""
+"Définissez le niveau de zoom maximal jusqu’auquel la carte est affichée. Par "
+"défaut : 19."
 
-#: Module.php:768
+#: Module.php:795
 msgid ""
 "Set the default bounds of the map by navigating to the desired view and "
 "clicking \"Set the current view as the default view\"."
 msgstr ""
+"Définissez les limites par défaut de la carte en vous plaçant sur la vue "
+"voulue, puis en cliquant sur « Set the current view as the default view »."
 
-#: Module.php:781 Module.php:979
+#: Module.php:808 Module.php:1006
 msgid "Default zoom of the map of an item"
-msgstr ""
+msgstr "Zoom par défaut de la carte d’un contenu"
 
-#: Module.php:782
+#: Module.php:809
 msgid ""
 "Maximum zoom level used by default, for example 12 for a city. It can be "
 "overridden by site. Keep empty for autofit."
 msgstr ""
+"Niveau de zoom maximal utilisé par défaut, par exemple 12 pour une ville. Il "
+"peut être remplacé par site. Laisser vide pour un cadrage automatique."
 
-#: Module.php:840
+#: Module.php:867
 #, php-format
 msgid ""
 "Select the basemap provider. Leave empty to use the global setting (%s). "
@@ -354,51 +383,67 @@ msgid ""
 "low vision, consider Esri.NatGeoWorldMap or OpenTopoMap, which have higher "
 "contrast between map features."
 msgstr ""
+"Choisissez le fournisseur de fond de carte. Laisser vide pour utiliser le "
+"paramètre général (%s). Ces fournisseurs sont proposés en l’état, sans "
+"garantie de service ni de rapidité. Les fonds de carte nécessitant une clé "
+"ou un jeton utilisent les identifiants définis dans les paramètres généraux, "
+"et affichent OpenStreetMap tant qu’ils ne sont pas renseignés. Pour les "
+"visiteurs malvoyants, préférez Esri.NatGeoWorldMap ou OpenTopoMap, plus "
+"contrastés entre les éléments de la carte."
 
-#: Module.php:843
+#: Module.php:870
 msgid "[Global setting]"
-msgstr ""
+msgstr "[Paramètre général]"
 
-#: Module.php:858
+#: Module.php:885
 #, php-format
 msgid ""
 "Set the minimum zoom level of the map. Leave empty to use the global setting "
 "(%s)."
 msgstr ""
+"Définissez le niveau de zoom minimal de la carte. Laisser vide pour utiliser "
+"le paramètre général (%s)."
 
-#: Module.php:877
+#: Module.php:904
 #, php-format
 msgid ""
 "Set the maximum zoom level of the map. Leave empty to use the global setting "
 "(%s)."
 msgstr ""
+"Définissez le niveau de zoom maximal de la carte. Laisser vide pour utiliser "
+"le paramètre général (%s)."
 
-#: Module.php:895
+#: Module.php:922
 msgid ""
 "Set the default bounds of the map by navigating to the desired view and "
 "clicking \"Set the current view as the default view\". Leave unconfigured to "
 "use the global setting."
 msgstr ""
+"Définissez les limites par défaut de la carte en vous plaçant sur la vue "
+"voulue, puis en cliquant sur « Set the current view as the default view ». "
+"Laisser non configuré pour utiliser le paramètre général."
 
-#: Module.php:930
+#: Module.php:957
 msgid "Add feature presence to advanced search"
-msgstr ""
+msgstr "Ajouter la présence d’éléments à la recherche avancée"
 
-#: Module.php:941
+#: Module.php:968
 msgid "Add geographic location to advanced search"
-msgstr ""
+msgstr "Ajouter le lieu géographique à la recherche avancée"
 
-#: Module.php:952
+#: Module.php:979
 msgid "Disable clustering of map features"
-msgstr ""
+msgstr "Désactiver le regroupement des éléments de la carte"
 
-#: Module.php:953
+#: Module.php:980
 msgid ""
 "Map features are markers, polygons, polylines, and rectangles. Note that "
 "large features may not cluster."
 msgstr ""
+"Les éléments de carte sont les marqueurs, polygones, polylignes et "
+"rectangles. Les grands éléments peuvent ne pas être regroupés."
 
-#: Module.php:965 src/Form/Fieldset/DefaultViewFieldset.php:16
+#: Module.php:992 src/Form/Fieldset/DefaultViewFieldset.php:16
 msgid ""
 "Select the basemap provider. The default is OpenStreetMap.Mapnik. These "
 "providers are offered AS-IS. There is no guarantee of service or speed. "
@@ -407,60 +452,77 @@ msgid ""
 "consider Esri.NatGeoWorldMap or OpenTopoMap, which have higher contrast "
 "between map features."
 msgstr ""
+"Choisissez le fournisseur de fond de carte. Par défaut : "
+"OpenStreetMap.Mapnik. Ces fournisseurs sont proposés en l’état, sans "
+"garantie de service ni de rapidité. Les fonds de carte nécessitant une clé "
+"ou un jeton utilisent les identifiants définis dans les paramètres généraux, "
+"et affichent OpenStreetMap tant qu’ils ne sont pas renseignés. Pour les "
+"visiteurs malvoyants, préférez Esri.NatGeoWorldMap ou OpenTopoMap, plus "
+"contrastés entre les éléments de la carte."
 
-#: Module.php:980
+#: Module.php:1007
 msgid ""
 "Maximum zoom level used by default, for example 12 for a city. Keep empty to "
 "use general setting."
 msgstr ""
+"Niveau de zoom maximal utilisé par défaut, par exemple 12 pour une ville. "
+"Laisser vide pour utiliser le paramètre général."
 
 #: src/Form/Element/UpdateFeatures.php:27
 msgid "[Remove label]"
-msgstr ""
+msgstr "[Retirer le libellé]"
 
 #: src/Form/Element/UpdateFeatures.php:31
 msgid "Select label property"
-msgstr ""
+msgstr "Choisir la propriété du libellé"
 
 #: src/Form/Element/UpdateFeatures.php:38
 msgid "Assigned media"
-msgstr ""
+msgstr "Média attaché"
 
 #: src/Form/Element/UpdateFeatures.php:44
 msgid "[Unassign media]"
-msgstr ""
+msgstr "[Détacher le média]"
 
 #: src/Form/Element/CopyCoordinates.php:30
 msgid "Copy from one item property containing both latitude and longitude"
 msgstr ""
+"Copier depuis une propriété du contenu contenant à la fois la latitude et la "
+"longitude"
 
 #: src/Form/Element/CopyCoordinates.php:31
 msgid "Copy from two item properties, one latitude and the other longitude"
 msgstr ""
+"Copier depuis deux propriétés du contenu, l’une pour la latitude, l’autre "
+"pour la longitude"
 
 #: src/Form/Element/CopyCoordinates.php:32
 msgid "Copy from one media property containing both latitude and longitude"
 msgstr ""
+"Copier depuis une propriété du média contenant à la fois la latitude et la "
+"longitude"
 
 #: src/Form/Element/CopyCoordinates.php:33
 msgid "Copy from two media properties, one latitude and the other longitude"
 msgstr ""
+"Copier depuis deux propriétés du média, l’une pour la latitude, l’autre pour "
+"la longitude"
 
 #: src/Form/Element/CopyCoordinates.php:47
 msgid "Select latitude property"
-msgstr ""
+msgstr "Choisir la propriété de latitude"
 
 #: src/Form/Element/CopyCoordinates.php:54
 msgid "Select longitude property"
-msgstr ""
+msgstr "Choisir la propriété de longitude"
 
 #: src/Form/Element/CopyCoordinates.php:59
 msgid "Latitude Longitude"
-msgstr "Latitude/Longitude"
+msgstr "Latitude Longitude"
 
 #: src/Form/Element/CopyCoordinates.php:60
 msgid "Longitude Latitude"
-msgstr ""
+msgstr "Longitude Latitude"
 
 #: src/Form/Element/CopyCoordinates.php:65
 msgid "Comma [,]"
@@ -468,25 +530,27 @@ msgstr "Virgule [,]"
 
 #: src/Form/Element/CopyCoordinates.php:66
 msgid "Space [ ]"
-msgstr "Space [ ]"
+msgstr "Espace [ ]"
 
 #: src/Form/Element/CopyCoordinates.php:67
 msgid "Slash [/]"
-msgstr "Barre [/]"
+msgstr "Barre oblique [/]"
 
 #: src/Form/Element/CopyCoordinates.php:68
 msgid "Colon [:]"
-msgstr ""
+msgstr "Deux-points [:]"
 
 #: src/Form/Fieldset/DefaultViewFieldset.php:56
 msgid "Scroll wheel zoom"
-msgstr ""
+msgstr "Zoom à la molette"
 
 #: src/Form/Fieldset/DefaultViewFieldset.php:57
 msgid ""
 "Set whether users can zoom with their mouse wheel when hovering over the "
 "map, either automatically upon page load or after clicking inside the map."
 msgstr ""
+"Indiquez si l’on peut zoomer à la molette en survolant la carte, dès le "
+"chargement de la page ou après un clic dans la carte."
 
 #: src/Form/Fieldset/DefaultViewFieldset.php:60
 msgid "Disabled"
@@ -494,44 +558,44 @@ msgstr "Désactivé"
 
 #: src/Form/Fieldset/DefaultViewFieldset.php:61
 msgid "Disabled until map click"
-msgstr ""
+msgstr "Désactivé jusqu’à un clic sur la carte"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:14
 msgid "Overlay mode"
-msgstr ""
+msgstr "Mode de superposition"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:15
 msgid "Exclusive"
-msgstr ""
+msgstr "Exclusif"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:17
 msgid "Inclusive"
-msgstr ""
+msgstr "Inclusif"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:28
 msgid "Overlay"
-msgstr "Surcouche"
+msgstr "Superposition"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:29
 msgid "Select overlay type"
-msgstr ""
+msgstr "Choisir le type de superposition"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:31
 msgid "Web Map Service (WMS)"
-msgstr ""
+msgstr "Web Map Service (WMS)"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:32
 msgid "Web Map Tile Service (WMTS)"
-msgstr ""
+msgstr "Web Map Tile Service (WMTS)"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:33
 msgid "IIIF Georeference Annotation"
-msgstr ""
+msgstr "Annotation de géoréférencement IIIF"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:34
 #: src/Form/Fieldset/OverlaysFieldset.php:125
 msgid "GeoJSON"
-msgstr "GéoJSON"
+msgstr "GeoJSON"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:65
 #: src/Form/Fieldset/OverlaysFieldset.php:178
@@ -552,37 +616,43 @@ msgstr "Les couches WMS, le cas échéant (séparées par des virgules)."
 #: src/Form/Fieldset/OverlaysFieldset.php:86
 #: src/Form/Fieldset/WmsOverlaysFieldset.php:45
 msgid "Styles"
-msgstr ""
+msgstr "Styles"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:87
 #: src/Form/Fieldset/WmsOverlaysFieldset.php:46
 msgid "The WMS styles, if any (comma-separated)."
-msgstr "Les styles WMS, le cas échéant (séparées par des virgules)."
+msgstr "Les styles WMS, le cas échéant (séparés par des virgules)."
 
 #: src/Form/Fieldset/OverlaysFieldset.php:136
 msgid "Label property key"
-msgstr ""
+msgstr "Clé de propriété du libellé"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:137
 msgid "Enter the GeoJSON property key to use for the popup label, if desired."
 msgstr ""
+"Saisissez la clé de propriété GeoJSON à utiliser pour le libellé de la "
+"bulle, le cas échéant."
 
 #: src/Form/Fieldset/OverlaysFieldset.php:147
 msgid "Comment property key"
-msgstr ""
+msgstr "Clé de propriété du commentaire"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:148
 msgid ""
 "Enter the GeoJSON property key to use for the popup comment, if desired."
 msgstr ""
+"Saisissez la clé de propriété GeoJSON à utiliser pour le commentaire de la "
+"bulle, le cas échéant."
 
 #: src/Form/Fieldset/OverlaysFieldset.php:158
 msgid "Show GeoJSON property list?"
-msgstr ""
+msgstr "Afficher la liste des propriétés GeoJSON ?"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:159
 msgid "Do you want to show all the available GeoJSON properties in the popup?"
 msgstr ""
+"Voulez-vous afficher toutes les propriétés GeoJSON disponibles dans la "
+"bulle ?"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:188
 msgid "Layer"
@@ -590,7 +660,7 @@ msgstr "Couche"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:198
 msgid "Tile matrix set"
-msgstr ""
+msgstr "Ensemble de matrices de tuiles"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:208
 msgid "Style"
@@ -598,11 +668,13 @@ msgstr "Style"
 
 #: src/Form/Fieldset/OverlaysFieldset.php:209
 msgid "The WMTS style. Defaults to \"default\"."
-msgstr ""
+msgstr "Le style WMTS. Par défaut : « default »."
 
 #: src/Form/Fieldset/QueryFieldset.php:16
 msgid "Attach items using this query. No query means all items."
 msgstr ""
+"Attacher les contenus correspondant à cette requête. Sans requête, tous les "
+"contenus sont attachés."
 
 #: src/Form/Fieldset/GroupsFieldset.php:10
 #: src/Form/Fieldset/GroupsFieldset.php:84
@@ -611,19 +683,19 @@ msgstr "Classes de ressource"
 
 #: src/Form/Fieldset/GroupsFieldset.php:11
 msgid "Property values (is exactly)"
-msgstr ""
+msgstr "Valeurs de propriété (est exactement)"
 
 #: src/Form/Fieldset/GroupsFieldset.php:12
 msgid "Property values (contains)"
-msgstr ""
+msgstr "Valeurs de propriété (contient)"
 
 #: src/Form/Fieldset/GroupsFieldset.php:13
 msgid "Property values (is resource with ID)"
-msgstr ""
+msgstr "Valeurs de propriété (est la ressource avec l’identifiant)"
 
 #: src/Form/Fieldset/GroupsFieldset.php:14
 msgid "Properties (has any value)"
-msgstr ""
+msgstr "Propriétés (a une valeur)"
 
 #: src/Form/Fieldset/GroupsFieldset.php:24
 msgid "Select a type…"
@@ -631,7 +703,7 @@ msgstr "Choisir un type…"
 
 #: src/Form/Fieldset/GroupsFieldset.php:35
 msgid "Feature type"
-msgstr ""
+msgstr "Type d’élément"
 
 #: src/Form/Fieldset/GroupsFieldset.php:38
 msgid "Polygon"
@@ -643,7 +715,7 @@ msgstr "Point"
 
 #: src/Form/Fieldset/GroupsFieldset.php:59
 msgid "Filter by resource class"
-msgstr ""
+msgstr "Filtrer par classe de ressource"
 
 #: src/Form/Fieldset/GroupsFieldset.php:64
 msgid "Select resource class"
@@ -661,120 +733,132 @@ msgid ""
 "that matches any part of the property value.</li><li>\"Is resource with "
 "ID\": enter the resource ID (item, item set, media).</li></ul>"
 msgstr ""
+"<p>Saisissez les valeurs, une par ligne. Le format de chaque valeur dépend "
+"du type de requête :</p><ul><li>« Est exactement » : saisissez une valeur "
+"identique à la valeur de la propriété.</li><li>« Contient » : saisissez une "
+"valeur qui correspond à une partie de la valeur de la propriété.</li><li>« "
+"Est la ressource avec l’identifiant » : saisissez l’identifiant de la "
+"ressource (contenu, collection, média).</li></ul>"
 
 #: src/Form/Fieldset/TimelineFieldset.php:32
 msgid "Title headline"
-msgstr ""
+msgstr "Titre principal"
 
 #: src/Form/Fieldset/TimelineFieldset.php:39
 msgid "Title text"
-msgstr ""
+msgstr "Texte du titre"
 
 #: src/Form/Fieldset/TimelineFieldset.php:49
 msgid "Fly to"
-msgstr ""
+msgstr "Aller vers"
 
 #: src/Form/Fieldset/TimelineFieldset.php:50
 msgid "Select the map view to fly to when navigating between events."
 msgstr ""
+"Choisissez la vue vers laquelle la carte se déplace lors de la navigation "
+"entre les événements."
 
 #: src/Form/Fieldset/TimelineFieldset.php:51
 msgid "Default view"
-msgstr ""
+msgstr "Vue par défaut"
 
 #: src/Form/Fieldset/TimelineFieldset.php:53
 msgid "Event marker, zoom 0"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 0"
 
 #: src/Form/Fieldset/TimelineFieldset.php:54
 msgid "Event marker, zoom 2"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 2"
 
 #: src/Form/Fieldset/TimelineFieldset.php:55
 msgid "Event marker, zoom 4"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 4"
 
 #: src/Form/Fieldset/TimelineFieldset.php:56
 msgid "Event marker, zoom 6"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 6"
 
 #: src/Form/Fieldset/TimelineFieldset.php:57
 msgid "Event marker, zoom 8"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 8"
 
 #: src/Form/Fieldset/TimelineFieldset.php:58
 msgid "Event marker, zoom 10"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 10"
 
 #: src/Form/Fieldset/TimelineFieldset.php:59
 msgid "Event marker, zoom 12"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 12"
 
 #: src/Form/Fieldset/TimelineFieldset.php:60
 msgid "Event marker, zoom 14"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 14"
 
 #: src/Form/Fieldset/TimelineFieldset.php:61
 msgid "Event marker, zoom 16"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 16"
 
 #: src/Form/Fieldset/TimelineFieldset.php:62
 msgid "Event marker, zoom 18"
-msgstr ""
+msgstr "Marqueur de l’événement, zoom 18"
 
 #: src/Form/Fieldset/TimelineFieldset.php:70
 msgid "Show contemporaneous events?"
-msgstr ""
+msgstr "Afficher les événements contemporains ?"
 
 #: src/Form/Fieldset/TimelineFieldset.php:71
 msgid ""
 "Check this if you want to show all events on the map that exist in the same "
 "time period as the current event (default view only)."
 msgstr ""
+"Cochez pour afficher sur la carte tous les événements de la même période que "
+"l’événement courant (vue par défaut uniquement)."
 
 #: src/Form/Fieldset/TimelineFieldset.php:78
 msgid "Timeline theme"
-msgstr ""
+msgstr "Thème de la frise chronologique"
 
 #: src/Form/Fieldset/TimelineFieldset.php:79
 msgid "Select the TimelineJS theme."
-msgstr ""
+msgstr "Choisissez le thème TimelineJS."
 
 #: src/Form/Fieldset/TimelineFieldset.php:82
 msgid "Contrast"
-msgstr ""
+msgstr "Contraste"
 
 #: src/Form/Fieldset/TimelineFieldset.php:91
 msgid "Timeline navigation position"
-msgstr ""
+msgstr "Position de la navigation de la frise"
 
 #: src/Form/Fieldset/TimelineFieldset.php:92
 msgid "Select the position of the timeline navigation."
-msgstr ""
+msgstr "Choisissez la position de la navigation de la frise."
 
 #: src/Form/Fieldset/TimelineFieldset.php:94
 msgid "Full width, below story slider and map"
-msgstr ""
+msgstr "Pleine largeur, sous le diaporama et la carte"
 
 #: src/Form/Fieldset/TimelineFieldset.php:95
 msgid "Full width, above story slider and map"
-msgstr ""
+msgstr "Pleine largeur, au-dessus du diaporama et de la carte"
 
 #: src/Form/Fieldset/TimelineFieldset.php:105
 msgid ""
 "Select the timestamp, interval or EDTF property to use when populating the "
 "timeline."
 msgstr ""
+"Choisissez la propriété d’horodatage, d’intervalle ou EDTF à utiliser pour "
+"alimenter la frise."
 
 #: src/Api/Adapter/MappingAdapter.php:45
 msgid "A mapping zone must have an item."
-msgstr ""
+msgstr "Une zone de carte doit avoir un contenu."
 
 #: src/Api/Adapter/MappingAdapter.php:51
 msgid "Map bounds must contain four numbers separated by commas"
 msgstr ""
 "Les limites de la carte doivent contenir quatre nombres séparés par une "
-"virgule"
+"virgule."
 
 #: src/Service/Form/Fieldset/TimelineFieldsetFactory.php:77
 msgid "Timestamp"
@@ -794,7 +878,7 @@ msgstr "Carte par requête"
 
 #: src/Site/BlockLayout/MapGroups.php:62
 msgid "Map by groups"
-msgstr ""
+msgstr "Carte par groupes"
 
 #: src/Site/BlockLayout/Map.php:16
 msgid "Map by attachments"
@@ -810,12 +894,12 @@ msgstr "Choisir un groupe"
 
 #: config/module.config.php:144
 msgid "Return to groups"
-msgstr ""
+msgstr "Retour aux groupes"
 
 #: config/module.config.php:145
 msgid "Type a place, then press Enter"
-msgstr ""
+msgstr "Saisissez un lieu, puis appuyez sur Entrée"
 
 #: config/module.config.php:146
 msgid "No places found"
-msgstr ""
+msgstr "Aucun lieu trouvé"
