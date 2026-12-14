@@ -64,7 +64,7 @@ const addFeature = function(feature, featureId, featureLabel, featureMediaId) {
     }
     mappingForm.append($('<input>', {
         type: 'hidden',
-        name: featureNamePrefix + '[o:media][o:id]',
+        name: featureNamePrefix + '[o:resource][o:id]',
         value: featureMediaId
     }));
     mappingForm.append($('<input>', {
@@ -105,9 +105,20 @@ const editFeature = function(feature) {
  * @param feature
  */
 const deleteFeature = function(feature) {
+    const featureNamePrefix = getFeatureNamePrefix(feature);
+    const idInput = $(`input[name="${featureNamePrefix}[o:id]"]`);
     // Remove the corresponding feature inputs from the form.
+    // An already saved feature keeps its identifier and is flagged, because the
+    // server deletes a feature only explicitly.
     // The bracket avoids to match layer 10 with prefix of layer 1.
-    $(`input[name^="${getFeatureNamePrefix(feature)}["]`).remove();
+    $(`input[name^="${featureNamePrefix}["]`).not(idInput).remove();
+    if (idInput.length) {
+        idInput.after($('<input>', {
+            type: 'hidden',
+            name: featureNamePrefix + '[o:delete]',
+            value: '1'
+        }));
+    }
 }
 
 /**
@@ -229,7 +240,9 @@ map.addControl(new L.Control.DefaultView(
 
 // Add saved features to the map.
 $.each(featuresData, function(index, data) {
-    const featureMediaId = data['o:media'] ? data['o:media']['o:id'] : null;
+    // Prefer generic o:resource, and fallback to o:media for old payloads.
+    const featureResource = data['o:resource'] || data['o:media'] || null;
+    const featureMediaId = featureResource ? featureResource['o:id'] : null;
     const geoJson = {
         type: data['o-module-mapping:geography-type'],
         coordinates: data['o-module-mapping:geography-coordinates'],
@@ -333,7 +346,7 @@ $('input.mapping-feature-image-select').on('change', function(e) {
     popupContent.data('selectedMediaId', thisInput.val());
 
     // Update corresponding form input when updating an image.
-    $(`input[name="${featureNamePrefix}[o:media][o:id]"]`).val(thisInput.val());
+    $(`input[name="${featureNamePrefix}[o:resource][o:id]"]`).val(thisInput.val());
 
     // Set the media title as the popup label if not already set.
     if (!popupLabel.val()) {
